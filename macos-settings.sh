@@ -10,6 +10,8 @@ defaults write com.apple.dock orientation -string "left"
 defaults write com.apple.dock autohide -bool true
 defaults write com.apple.dock magnification -bool true
 defaults write com.apple.dock largesize -int 30
+defaults write com.apple.dock tilesize -int 36
+defaults write com.apple.dock show-recents -bool false
 
 echo 'Setting up misc...'
 # Always use expanded save dialog:

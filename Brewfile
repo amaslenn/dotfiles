@@ -47,8 +47,6 @@ cask "font-cascadia-code"
 cask "git-credential-manager"
 # Desktop automation application
 cask "hammerspoon"
-# Windows manager and desktop organiser
-cask "hazeover"
 # Multi-platform web browser
 cask "microsoft-edge"
 # Move and resize windows using keyboard shortcuts or snap areas
@@ -60,6 +58,7 @@ cask "visual-studio-code"
 # Rust-based terminal
 cask "warp"
 mas "1Password for Safari", id: 1569813296
+mas "HazeOver 2", id: 430798174
 mas "Menu World Time", id: 1446377255
 mas "Perplexity", id: 6714467650
 mas "Things", id: 904280696

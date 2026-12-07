@@ -6,6 +6,7 @@
     link:
       relink: true
       force: true
+      create: true
 
 # Ref: https://ohmyz.sh
 - shell:
@@ -20,6 +21,7 @@
     ~/.vimrc: vimrc
     ~/.tmux.conf: tmux.conf
     ~/.hammerspoon/init.lua: hammerspoon.lua
+    ~/.config/herdr/config.toml: herdr.toml
 
 # vim, fzf
 - create:

@@ -7,6 +7,7 @@
 
 - link:
     ~/.gitconfig: gitconfig
+    ~/.config/herdr/config.toml: herdr.toml
 
 - shell:
   - command: |

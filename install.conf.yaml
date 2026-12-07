@@ -15,6 +15,12 @@
     description: Install Oh-My-Zsh
     stdout: true
     stderr: true
+- create:
+  - ~/.oh-my-zsh/custom/plugins/
+- shell:
+  - command: |
+      git clone https://github.com/zsh-users/zsh-autosuggestions ~/.oh-my-zsh/custom/plugins/zsh-autosuggestions || true
+  - command: omz plugin enable zsh-autosuggestions
 
 - link:
     ~/.gitconfig: gitconfig
@@ -36,3 +42,12 @@
   - command: |
       ~/.fzf/install --all
     description: Install fzf
+
+# tmux
+- create:
+  - ~/.tmux/plugins/
+- shell:
+  - command: |
+      git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm || true
+    descriptioin: Clone tmux tmp
+

@@ -20,7 +20,7 @@
 - shell:
   - command: |
       git clone https://github.com/zsh-users/zsh-autosuggestions ~/.oh-my-zsh/custom/plugins/zsh-autosuggestions || true
-  - command: omz plugin enable zsh-autosuggestions
+  - command: zsh -ic 'omz plugin enable zsh-autosuggestions' || true
 
 - link:
     ~/.gitconfig: gitconfig
@@ -49,5 +49,5 @@
 - shell:
   - command: |
       git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm || true
-    descriptioin: Clone tmux tmp
+    description: Clone tmux tmp
 
